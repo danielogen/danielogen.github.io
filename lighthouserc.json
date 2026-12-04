@@ -8,6 +8,7 @@
         "http://localhost/research.html",
         "http://localhost/showcase.html",
         "http://localhost/talks.html",
+        "http://localhost/research-statement.html",
         "http://localhost/papers/scam-repatch.html"
       ],
       "numberOfRuns": 1,

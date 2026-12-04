@@ -1,0 +1,28 @@
+---
+layout: default
+---
+{%- comment -%}
+Research and teaching statements. Front matter: title, eyebrow, lead, updated (date),
+navbar_title (which menu item to highlight), and related: { label, url } for the companion page.
+{%- endcomment -%}
+<article class="statement">
+    <header class="page-header">
+        <span class="eyebrow">{{ page.eyebrow }}</span>
+        <h1>{{ page.title }}</h1>
+        {%- if page.lead %}
+        <p class="lead">{{ page.lead }}</p>
+        {%- endif %}
+        <div class="statement-meta">
+            <span>{{ site.data.profile.primary_name }} · Updated {{ page.updated | date: "%B %Y" }}</span>
+            <span class="statement-actions">
+                <button class="pub-link" type="button" onclick="window.print()"><i class="fas fa-file-arrow-down"></i> Print or save as PDF</button>
+                {%- if page.related %}
+                <a class="pub-link" href="{{ page.related.url | relative_url }}"><i class="fas fa-arrow-right"></i> {{ page.related.label }}</a>
+                {%- endif %}
+            </span>
+        </div>
+    </header>
+    <div class="statement-body panel">
+        {{ content }}
+    </div>
+</article>

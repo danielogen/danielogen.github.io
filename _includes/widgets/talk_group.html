@@ -11,7 +11,7 @@
         <li class="panel talk">
             <div class="talk-year">{{ t.year }}</div>
             <div class="talk-body">
-                <h3 class="talk-title">{% if paper %}<a class="text-body" href="{{ paper.url | relative_url }}">{{ t.title }}</a>{% else %}{{ t.title }}{% endif %}</h3>
+                <h3 class="talk-title">{% if paper %}<a class="text-body talk-link" href="{{ paper.url | relative_url }}">{{ t.title }}</a>{% else %}{{ t.title }}{% endif %}</h3>
                 <div class="talk-meta">
                     <span><i class="fas fa-calendar"></i> {{ t.event }}</span>
                     {%- if t.location %}<span><i class="fas fa-location-dot"></i> {{ t.location }}</span>{% endif %}
