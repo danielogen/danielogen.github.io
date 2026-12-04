@@ -1,0 +1,30 @@
+---
+layout: default
+title: Talks
+navbar_title: Talks
+description: "Talks and conference presentations by Daniel Ogenrwot at SCAM, ASE, MSR, AIware, SEDE, and EGU, on AI coding agents, patch integration, software ecosystems, and air quality data."
+---
+{%- assign talks = site.data.talks -%}
+{%- assign total = talks.conference.size | plus: talks.invited.size -%}
+{%- assign places = "" -%}
+{%- for t in talks.conference -%}{%- if t.location -%}{%- assign country = t.location | split: ", " | last -%}{%- assign places = places | append: country | append: "|" -%}{%- endif -%}{%- endfor -%}
+{%- for t in talks.invited -%}{%- if t.location -%}{%- assign country = t.location | split: ", " | last -%}{%- assign places = places | append: country | append: "|" -%}{%- endif -%}{%- endfor -%}
+{%- assign countries = places | split: "|" | uniq -%}
+
+<header class="page-header">
+    <span class="eyebrow">Presentations</span>
+    <h1>Talks</h1>
+    <p class="lead">
+        Conference presentations of my research on AI coding agents, patch integration across forks, software
+        ecosystems, and air-quality data infrastructure, plus invited talks. Each talk links to the paper behind it.
+    </p>
+</header>
+
+<div class="panel stats stats-3 mb-5">
+    <div class="stat"><div class="stat-value">{{ total }}</div><div class="stat-label">Talks</div></div>
+    <div class="stat"><div class="stat-value">{{ talks.conference.size }}</div><div class="stat-label">Conference presentations</div></div>
+    <div class="stat"><div class="stat-value">{{ countries.size }}</div><div class="stat-label">Countries</div></div>
+</div>
+
+{% include widgets/talk_group.html list=talks.invited title="Invited talks" %}
+{% include widgets/talk_group.html list=talks.conference title="Conference presentations" %}

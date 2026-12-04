@@ -6,6 +6,8 @@ pages:
   url: /research
 - name: Publications
   url: /publications
+- name: Talks
+  url: /talks
 - name: Service
   url: /services
 - name: Teaching

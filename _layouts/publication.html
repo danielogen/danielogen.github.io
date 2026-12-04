@@ -33,6 +33,11 @@ citation_* meta tags that _includes/head.html adds for these pages.
             {%- if doi != "" %}<span class="pub-doi">DOI <a href="https://doi.org/{{ doi }}" target="_blank" rel="noopener">{{ doi }}</a></span>{% endif %}
         </p>
         {%- endif %}
+        {%- assign all_talks = site.data.talks.conference | concat: site.data.talks.invited -%}
+        {%- assign talk = all_talks | where: "paper", item.slug | first -%}
+        {%- if talk %}
+        <p class="pub-talk"><i class="fas fa-microphone"></i> Presented at <a href="{{ '/talks' | relative_url }}">{{ talk.event }}</a>{% if talk.location %}, {{ talk.location }}{% endif %}{% if talk.format == "remote" %} (remote){% elsif talk.format == "poster" %} (poster){% endif %}</p>
+        {%- endif %}
         <div class="pub-links">{% include widgets/pub_links.html item=item %}</div>
     </header>
 

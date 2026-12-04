@@ -1,0 +1,35 @@
+{%- comment -%} One group of talks on the Talks page. Params: list, title. {%- endcomment -%}
+{%- if include.list and include.list.size > 0 %}
+<section class="section reveal pt-0 mb-5">
+    <div class="section-head">
+        <div><span class="eyebrow">{{ include.list.size }} {% if include.list.size == 1 %}talk{% else %}talks{% endif %}</span><h2 class="section-title">{{ include.title }}</h2></div>
+    </div>
+    <ol class="talk-list">
+        {% for t in include.list %}
+        {%- assign paper = nil -%}
+        {%- if t.paper -%}{%- assign paper = site.publications | where: "slug", t.paper | first -%}{%- endif %}
+        <li class="panel talk">
+            <div class="talk-year">{{ t.year }}</div>
+            <div class="talk-body">
+                <h3 class="talk-title">{% if paper %}<a class="text-body" href="{{ paper.url | relative_url }}">{{ t.title }}</a>{% else %}{{ t.title }}{% endif %}</h3>
+                <div class="talk-meta">
+                    <span><i class="fas fa-calendar"></i> {{ t.event }}</span>
+                    {%- if t.location %}<span><i class="fas fa-location-dot"></i> {{ t.location }}</span>{% endif %}
+                    {%- case t.format -%}
+                    {%- when "remote" %}<span class="talk-badge">Remote</span>
+                    {%- when "poster" %}<span class="talk-badge">Poster</span>
+                    {%- endcase %}
+                </div>
+                {%- if paper or t.slides or t.video %}
+                <div class="pub-links">
+                    {%- if paper %}<a class="pub-link" href="{{ paper.url | relative_url }}"><i class="fas fa-file-lines"></i> Paper</a>{% endif %}
+                    {%- if t.slides %}<a class="pub-link" href="{{ t.slides }}" target="_blank" rel="noopener" data-goatcounter-click="talk/slides/{{ t.title | slugify }}"><i class="fas fa-person-chalkboard"></i> Slides</a>{% endif %}
+                    {%- if t.video %}<a class="pub-link" href="{{ t.video }}" target="_blank" rel="noopener" data-goatcounter-click="talk/video/{{ t.title | slugify }}"><i class="fab fa-youtube"></i> Video</a>{% endif %}
+                </div>
+                {%- endif %}
+            </div>
+        </li>
+        {% endfor %}
+    </ol>
+</section>
+{%- endif %}

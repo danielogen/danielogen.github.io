@@ -458,6 +458,27 @@ mark { background: var(--accent-soft); color: var(--text); }
     padding: .9rem 1rem; margin: 0; white-space: pre-wrap; word-break: break-word;
 }
 .pub-bibtex .copy-btn { position: absolute; top: .45rem; right: .45rem; }
+/* Talks page */
+.stats-3 { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 767.98px) {
+    .stats-3 { grid-template-columns: repeat(3, 1fr); }
+    .stats-3 .stat { border-bottom: 0; border-right: 1px solid var(--border); padding: 1rem .5rem; }
+    .stats-3 .stat:last-child { grid-column: auto; border-right: 0; }
+    .stats-3 .stat-value { font-size: 1.6rem; }
+}
+.talk-list { list-style: none; padding: 0; margin: 0; display: grid; gap: .9rem; }
+.talk { display: flex; gap: 1.25rem; padding: 1.15rem 1.35rem; }
+.talk-year { flex: 0 0 52px; font-family: var(--font-serif); font-weight: 700; font-size: 1.15rem; color: var(--accent-ink); line-height: 1.4; }
+.talk-body { min-width: 0; }
+.talk-title { font-size: 1.02rem; font-weight: 600; line-height: 1.4; margin: 0 0 .35rem; }
+.talk-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem 1rem; font-size: .86rem; color: var(--muted); }
+.talk-meta .icon { margin-right: .3rem; opacity: .8; }
+.talk-badge { font-size: .72rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--tag-service); background: color-mix(in srgb, var(--tag-service) 12%, transparent); border-radius: 999px; padding: .1rem .55rem; }
+.talk .pub-links { margin-top: .6rem; }
+@media (max-width: 575.98px) { .talk { flex-direction: column; gap: .25rem; padding: 1rem 1.1rem; } .talk-year { flex: none; } }
+.pub-talk { font-size: .86rem; color: var(--muted); margin: .5rem 0 0; }
+.pub-talk .icon { color: var(--accent-ink); margin-right: .3rem; }
+
 /* Teaching: supervision lists */
 .sup-list { list-style: none; padding: 0; margin: 0; }
 .sup-list li { padding: .65rem 0; border-top: 1px solid var(--border); }
