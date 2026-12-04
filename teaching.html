@@ -84,7 +84,11 @@ description: "Teaching experience of Daniel Ogenrwot at UNLV and Gulu University
 </section>
 
 <!-- Scholarship of teaching -->
-{% if capstone %}
+{%- assign edu_pubs = "" | split: "" -%}
+{%- assign toce = site.publications | where: "slug", "toce-string-interpolation" | first -%}
+{%- if toce %}{% assign edu_pubs = edu_pubs | push: toce %}{% endif -%}
+{%- if capstone %}{% assign edu_pubs = edu_pubs | push: capstone %}{% endif -%}
+{% if edu_pubs.size > 0 %}
 <section class="section reveal">
     <div class="section-head">
         <div><span class="eyebrow">Beyond the classroom</span><h2 class="section-title">Computing education</h2></div>
@@ -92,14 +96,53 @@ description: "Teaching experience of Daniel Ogenrwot at UNLV and Gulu University
     <div class="row">
         <div class="col-lg-8 mb-4">
             <div class="panel panel-pad h-100">
-                <div class="panel-title"><i class="fas fa-book"></i> Research on teaching</div>
-                {% include widgets/publication_item.html item=capstone show_abstract=false %}
+                <div class="panel-title"><i class="fas fa-book"></i> Research on teaching and learning</div>
+                {% for p in edu_pubs %}{% include widgets/publication_item.html item=p show_abstract=false %}{% endfor %}
             </div>
         </div>
         <div class="col-lg-4 mb-4">
             <div class="panel panel-pad h-100">
                 <div class="panel-title"><i class="fas fa-pen-nib"></i> Reviewing</div>
                 <p class="mb-0 text-muted">Reviewer for <strong>ACM Transactions on Computing Education (TOCE)</strong>, the ACM journal on computing education research.</p>
+            </div>
+        </div>
+    </div>
+</section>
+{% endif %}
+
+<!-- Supervision & mentoring -->
+{%- assign sup = t.supervision -%}
+{% if sup %}
+<section class="section reveal">
+    <div class="section-head">
+        <div><span class="eyebrow">Mentoring</span><h2 class="section-title">Supervision</h2></div>
+    </div>
+    <div class="row">
+        <div class="col-lg-5 mb-4">
+            <div class="panel panel-pad h-100">
+                <div class="panel-title"><i class="fas fa-graduation-cap"></i> Graduate research</div>
+                <ul class="sup-list">
+                    {% for g in sup.graduate %}
+                    <li>
+                        <div class="sup-title">{{ g.title }}</div>
+                        <div class="sup-meta">{{ g.student }} · {{ g.degree }} · {{ g.year }}{% if g.status %} ({{ g.status }}){% endif %}</div>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </div>
+        </div>
+        <div class="col-lg-7 mb-4">
+            <div class="panel panel-pad h-100">
+                <div class="panel-title"><i class="fas fa-users"></i> Undergraduate capstone projects</div>
+                <p class="small text-muted mb-2">{{ sup.capstone_note }}</p>
+                <ul class="sup-list">
+                    {% for c in sup.capstone %}
+                    <li>
+                        <div class="sup-title">{{ c.title }}</div>
+                        <div class="sup-meta">{{ c.students }} · {{ c.year }}</div>
+                    </li>
+                    {% endfor %}
+                </ul>
             </div>
         </div>
     </div>

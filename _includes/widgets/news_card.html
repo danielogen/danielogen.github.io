@@ -1,6 +1,6 @@
 {%- comment -%}
 News are stored one file per year in _news/<year>.md, each with a `year` field
-and a `news` list of { date, title, tag } items (tag: paper | award | service).
+and a `news` list of { date, title, tag } items (tag: paper | award | service | milestone).
 All items are listed, newest first, inside a fixed-height panel that scrolls (.scroll-area).
 {%- endcomment -%}
 {%- assign year_docs = site.news | sort: "year" | reverse -%}
@@ -13,6 +13,7 @@ All items are listed, newest first, inside a fixed-height panel that scrolls (.s
         {%- case item.tag -%}
         {%- when "award" -%}{%- assign icon = "fas fa-trophy" -%}
         {%- when "service" -%}{%- assign icon = "fas fa-users" -%}
+        {%- when "milestone" -%}{%- assign icon = "fas fa-graduation-cap" -%}
         {%- else -%}{%- assign icon = "fas fa-file-lines" -%}
         {%- endcase %}
         <li class="news-item">

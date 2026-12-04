@@ -458,6 +458,13 @@ mark { background: var(--accent-soft); color: var(--text); }
     padding: .9rem 1rem; margin: 0; white-space: pre-wrap; word-break: break-word;
 }
 .pub-bibtex .copy-btn { position: absolute; top: .45rem; right: .45rem; }
+/* Teaching: supervision lists */
+.sup-list { list-style: none; padding: 0; margin: 0; }
+.sup-list li { padding: .65rem 0; border-top: 1px solid var(--border); }
+.sup-list li:first-child { border-top: 0; padding-top: 0; }
+.sup-title { font-weight: 600; line-height: 1.4; }
+.sup-meta { font-size: .85rem; color: var(--muted); margin-top: .15rem; }
+
 /* Paper pages (_layouts/publication.html) */
 .pub-crumb { padding-top: 1.75rem; font-size: .9rem; font-weight: 600; }
 .pub-crumb .icon { margin-right: .25rem; transition: transform .15s; }
@@ -507,6 +514,7 @@ main .pub-related li a:not(.btn):hover { color: var(--accent-ink); }
 }
 .news-icon.tag-award { color: var(--tag-award); background: color-mix(in srgb, var(--tag-award) 14%, transparent); }
 .news-icon.tag-service { color: var(--tag-service); background: color-mix(in srgb, var(--tag-service) 12%, transparent); }
+.news-icon.tag-milestone { color: var(--accent-ink); background: color-mix(in srgb, var(--accent) 16%, transparent); }
 .news-text { font-size: .93rem; color: var(--text-soft); }
 @media (max-width: 575.98px) {
     /* phones: date on its own line so the text gets the full width */

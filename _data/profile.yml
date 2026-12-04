@@ -9,7 +9,7 @@ positions:
   logo: /assets/images/badges/unlv.svg
 
 email: "ogenrwot@unlv.nevada.edu"
-cv_link: /assets/pdf/DanielOgenrwot-CV-20260105.pdf
+cv_link: /assets/pdf/DanielOgenrwot-CV-20261201.pdf
 gscholar: ZpCrmOQAAAAJ
 github: danielogen
 dblp: https://dblp.org/pid/275/0016.html
@@ -81,7 +81,7 @@ education:
   logo: /assets/images/badges/makerere.svg
   dept: College of Computing and Information Sciences
   position: MSc in Computer Science
-  date: 2019 - 2021
+  date: 2018 - 2020
 - name: Gulu University, Uganda
   logo: /assets/images/badges/gulu.svg
   dept: Department of Computer Science
@@ -99,6 +99,11 @@ experience:
   dept: Google.org funded
   position: Ph.D. Research Fellow
   date: 2023 - present
+- name: AirQo Project, Makerere University
+  logo: /assets/images/badges/airqo.svg
+  dept: Google.org funded
+  position: Software Engineer
+  date: 2019 - 2022
 - name: Gulu University, Uganda
   logo: /assets/images/badges/gulu.svg
   dept: Department of Computer Science
@@ -106,7 +111,7 @@ experience:
   date: 2022 - 2023
 
 awards:
-- name: UNLV College of Engineering Marjorie & Victor Kunkel Engineering Scholarship
+- name: UNLV College of Engineering Marjorie & Victor Kunkel Engineering Scholarship ($4,000)
   date: 2026
 - name: Distinguished Artifact Award, IEEE SCAM 2025
   date: 2025
@@ -118,6 +123,8 @@ awards:
   date: 2024
 - name: UNLV Graduate Professional and Student Association (GPSA) Research Grant ($1,456)
   date: 2024
+- name: Certificate of Academic Excellence, UNLV Alliance of Professionals of African Heritage
+  date: 2023
 - name: MTN MoMo Open API Challenge — 1st Runner-up ($2,000)
   date: 2019
 - name: Makerere University Mak–Sida Bilateral Program Scholarship (~$15,000)
