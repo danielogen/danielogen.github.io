@@ -1,0 +1,53 @@
+# Talks, from the Presentations section of the CV. Newest first within each group.
+# `paper` is the file name of the matching publication in _publications/ (it links the talk to
+# its paper page, and the paper page shows where it was presented).
+# Optional per talk: `slides` and `video` URLs, which show up as buttons.
+# `format`: in-person | remote | poster
+invited:
+  - year: 2020
+    title: Introduction to Machine Learning
+    event: Google DevFest, Gulu Chapter
+    location: Gulu, Uganda
+    format: in-person
+
+conference:
+  - year: 2026
+    title: "AgenticFlict: A Large-Scale Dataset of Merge Conflicts in AI Coding Agent Pull Requests on GitHub"
+    event: AIware 2026, Benchmark & Dataset Track
+    format: remote
+    paper: aiware-agenticflict
+  - year: 2026
+    title: "How AI Coding Agents Modify Code: A Large-Scale Study of GitHub Pull Requests"
+    event: MSR 2026, Mining Challenge Track
+    format: remote
+    paper: msr-ai-coding-agents
+  - year: 2025
+    title: Refactoring-Aware Patch Integration Across Structurally Divergent Java Forks
+    event: IEEE SCAM 2025
+    location: Auckland, New Zealand
+    format: in-person
+    paper: scam-repatch
+  - year: 2025
+    title: Structural and Connectivity Patterns in the Maven Central Software Dependency Network
+    event: SEDE 2025
+    location: New Orleans, LA, USA
+    format: in-person
+    paper: sede-maven-network
+  - year: 2025
+    title: Design and Evaluation of a Scalable Data Pipeline for AI-Driven Air Quality Monitoring in Low-Resource Settings
+    event: SEDE 2025
+    location: New Orleans, LA, USA
+    format: in-person
+    paper: sede-airqo-pipeline
+  - year: 2024
+    title: "PatchTrack: Analyzing ChatGPT's Impact on Software Patch Decision-Making in Pull Requests"
+    event: ASE 2024
+    location: Sacramento, CA, USA
+    format: poster
+    paper: ase-patchtrack
+  - year: 2023
+    title: "Data Management in Resource-Limited Settings: Unpacking the Role of Robust Digital Solutions for Air Quality Data Management in African Cities"
+    event: EGU General Assembly 2023
+    location: Vienna, Austria
+    format: in-person
+    paper: egu-air-quality-data-management

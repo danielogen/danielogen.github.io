@@ -39,7 +39,7 @@ institutions:
     period: 2023 – present
     courses:
       - code: CS 472/672
-        name: Software Product Design I (Senior Design)
+        name: Software Product Design & Development I (Senior Design)
         level: Undergraduate & Graduate
         role: Teaching Assistant
         terms: "Fall & Spring 2023–2025 (Sec. 1001); Spring 2024, Fall 2025 (Sec. 1002); 2026"
@@ -49,14 +49,14 @@ institutions:
         name: Design and Analysis of Algorithms
         level: Undergraduate & Graduate
         role: Teaching Assistant
-        terms: Summer 2023
-        years: [2023]
+        terms: "2024 (30 students)"
+        years: [2024]
         about: Algorithm design techniques, complexity analysis, and proofs of correctness.
       - code: CS 789
         name: Software Re-engineering
         level: Graduate (MS/PhD)
         role: Teaching Assistant
-        terms: Fall 2025, 2026
+        terms: "Fall 2025 (13 students), 2026 (12 students)"
         years: [2025, 2026]
         about: Understanding, refactoring, and modernizing large existing software systems.
 
@@ -103,14 +103,14 @@ institutions:
         terms: "2018, 2019, 2021, 2022"
         years: [2018, 2019, 2021, 2022]
         about: Server-side web development and web application architecture.
-      - code: GCS
-        name: Mobile Web Application Development in Java
+      - code: GCS 3204
+        name: Mobile Application Development in Java
         level: Undergraduate
         role: Instructor
         terms: "2018, 2019, 2021, 2022"
         years: [2018, 2019, 2021, 2022]
         about: Building mobile and web applications with Java.
-      - code: GCS
+      - code: GCS 3102
         name: Mobile Web Application Development
         level: Undergraduate
         role: Instructor
@@ -124,3 +124,29 @@ institutions:
         terms: "2022"
         years: [2022]
         about: Designing and building browser-based games.
+
+# Supervision & mentoring (from the CV). Shown on the Teaching page.
+supervision:
+  graduate:
+    - year: 2025
+      student: Grant Katureebe
+      degree: M.Sc. ICT for Development (ICT4D), Gulu University
+      title: "Designing a Low-Cost Multimodal Internet of Things Sensor Network for Hyperlocal Air Quality Monitoring in Uganda: A Case Study of Gulu City"
+      status: ongoing
+  capstone_note: Gulu University, B.Sc. Computer Science and Bachelor of ICT teams; all projects completed.
+  capstone:
+    - year: 2022
+      title: "TraceX: Mobile App for Verifying the Authenticity of ICT Products"
+      students: Kiiza Trevour, Kansiime Kenneth, Oketch Edward
+    - year: 2022
+      title: Medicine Authentication System
+      students: Brian Okwairwoth Ojuk, Vivian Akot, Wilber Asiime
+    - year: 2021
+      title: Smart Soil Analyzer
+      students: Alinda Fortunate, Mahirwe Jovile, Mujunante Wensi
+    - year: 2021
+      title: Smart Fish Pond Monitoring System
+      students: Onen Geoffrey, Ayura Florence, Sebaggala Herbert
+    - year: 2021
+      title: Automated Android Hardcopy Document Digitizer (AHDD)
+      students: Ochola Samuel, Anek Diana, Obalim Douglas Francis

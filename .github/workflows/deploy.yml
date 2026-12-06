@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - name: Checkout 🛎️
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
     - name: Sync Google Scholar and researchr (metrics, publications, committees)
       if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
       continue-on-error: true
