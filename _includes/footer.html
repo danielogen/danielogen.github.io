@@ -7,7 +7,7 @@
                     <strong class="text-body">{{ site.data.profile.primary_name }}</strong>
                 </div>
                 <div>PhD Candidate &middot; Department of Computer Science &middot; University of Nevada, Las Vegas</div>
-                <div class="mt-1"><span class="email-text">{{ site.data.profile.email | replace: "@", " [at] " }}</span></div>
+                <div class="mt-1"><span class="email-text">{{ site.data.profile.email | replace: "@", "[at]" | replace: ".", "[dot]" }}</span></div>
             </div>
             <div class="col-lg-4 col-md-6 mb-4 mb-lg-0 d-flex flex-column align-items-md-end align-items-lg-start" style="gap: .75rem;">
                 <div class="footer-social">{% include social_links.html %}</div>

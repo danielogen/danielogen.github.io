@@ -4,6 +4,7 @@ date: 2026-06-01 00:00:00 +0000
 selected: true
 pub: "Empirical Software Engineering (EMSE)"
 pub_post: ", 31(5), 136"
+pub_last: " &middot; Presented in the Journal-First Track at ICSE 2027, Dublin."
 pub_date: "2026"
 type: journal
 venue_short: "EMSE 2026"

@@ -1,11 +1,11 @@
 ---
 title: "PyReprism: A Shared Lexical Foundation for Polyglot Code Analysis"
-date: 2026-10-29 00:00:00 +0000
+date: 2026-12-16 00:00:00 +0000
 selected: false
-pub: "arXiv preprint arXiv:2610.39224"
-pub_date: "2026"
-type: preprint
-venue_short: "arXiv 2026"
+pub: "34th IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER), Tool Demo Track"
+pub_date: "2027"
+type: conference
+venue_short: "SANER 2027"
 topics: [ai4se]
 abstract: >-
   Empirical studies of polyglot repositories apply the same analyses to every language of a corpus,
